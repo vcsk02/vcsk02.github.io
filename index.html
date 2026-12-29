@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d13">
+  <meta name="description" content="Vineeth Kandukuri is a software engineer in San Jose working on applied AI, computer vision, retrieval systems, and ML evaluation.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vineeth Kandukuri · Applied AI &amp; Software Engineering">
+  <meta property="og:description" content="Explore projects in retrieval-augmented generation, computer vision, and reproducible ML evaluation.">
+  <meta property="og:url" content="https://vcsk02.github.io/">
+  <meta property="og:image" content="https://vcsk02.github.io/assets/neural-field.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://vcsk02.github.io/">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <title>Vineeth Kandukuri · Applied AI &amp; Software Engineering</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="edge header-inner">
+      <a class="brand" href="#top">
+        <span class="monogram" aria-hidden="true">VK</span>
+        <span>Vineeth Kandukuri</span>
+      </a>
+      <nav aria-label="Primary" class="primary-nav">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+      </nav>
+      <a class="header-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-visual" aria-hidden="true">
+        <img src="assets/neural-field.webp" width="1536" height="1024" fetchpriority="high" alt="">
+      </div>
+      <div class="edge hero-inner">
+        <p class="eyebrow hero-role"><span aria-hidden="true"></span> Software Engineer · Applied AI / ML</p>
+        <h1 id="hero-title">I build AI systems<br class="desktop-break"> <span>you can put to work.</span></h1>
+        <p class="hero-summary">I’m Vineeth, a software engineer working on retrieval, computer vision, and ways to measure how models behave under real constraints.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="button button-outline" href="https://github.com/vcsk02">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="focus-band">
+      <ul class="edge focus-list" aria-label="Technical focus">
+        <li><span class="focus-symbol" aria-hidden="true">✧</span> Retrieval &amp; LLMs</li>
+        <li><span class="focus-symbol" aria-hidden="true">◈</span> Computer Vision</li>
+        <li><span class="focus-symbol" aria-hidden="true">▥</span> ML Evaluation</li>
+        <li><span class="focus-symbol" aria-hidden="true">⌘</span> Software Systems</li>
+      </ul>
+    </div>
+
+    <section class="section edge work" id="projects" aria-labelledby="work-title">
+      <div class="section-intro work-intro">
+        <div>
+          <p class="eyebrow">Portfolio</p>
+          <h2 id="work-title">Selected projects<span class="period">.</span></h2>
+          <p>Explore how I build, test, and evaluate AI systems.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter projects" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="language" aria-pressed="false">LLMs &amp; Agents</button>
+          <button type="button" data-filter="vision" aria-pressed="false">Vision</button>
+          <button type="button" data-filter="systems" aria-pressed="false">Systems</button>
+        </div>
+        <p class="sr-only" id="project-count" aria-live="polite"></p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card" data-categories="language" aria-labelledby="clinical-title">
+          <div class="project-art art-clinical" aria-hidden="true"></div>
+          <div class="project-body">
+            <p class="project-category">Retrieval-Augmented Generation</p>
+            <h3 id="clinical-title">Clinical AI Assistant</h3>
+            <p>An offline-first research prototype that answers natural-language questions using a supplied collection of datasets and papers.</p>
+            <ul class="tag-list" aria-label="Technologies">
+              <li>FastAPI</li><li>Streamlit</li><li>Chroma / FAISS</li>
+            </ul>
+            <div class="project-links">
+              <a class="case-link" href="https://github.com/vcsk02/clinical-ai-assistant" data-case="case-clinical">Case study <span aria-hidden="true">→</span></a>
+              <a class="source-link" href="https://github.com/vcsk02/clinical-ai-assistant" aria-label="Clinical AI Assistant source on GitHub">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-categories="vision" aria-labelledby="roadsight-title">
+          <div class="project-art art-roadsight" aria-hidden="true"></div>
+          <div class="project-body">
+            <p class="project-category">Computer Vision · Evaluation</p>
+            <h3 id="roadsight-title">RoadSight</h3>
+            <p>A reproducible benchmark that measures how fog, glare, occlusion, and other image degradations affect pedestrian detection.</p>
+            <ul class="tag-list" aria-label="Technologies">
+              <li>Python</li><li>Torchvision</li><li>COCO</li>
+            </ul>
+            <div class="project-links">
+              <a class="case-link" href="https://github.com/vcsk02/roadsight-perception/blob/main/docs/EXPERIMENT.md" data-case="case-roadsight">Case study <span aria-hidden="true">→</span></a>
+              <a class="source-link" href="https://github.com/vcsk02/roadsight-perception" aria-label="RoadSight source on GitHub">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-categories="vision systems" aria-labelledby="pore-title">
+          <div class="project-art art-poremeasure" aria-hidden="true"></div>
+          <div class="project-body">
+            <p class="project-category">Image Segmentation · Inference</p>
+            <h3 id="pore-title">PoreMeasure</h3>
+            <p>An image segmentation study that compares a small U-Net with Otsu thresholding and checks inference parity across Python and C++.</p>
+            <ul class="tag-list" aria-label="Technologies">
+              <li>PyTorch</li><li>ONNX Runtime</li><li>C++</li>
+            </ul>
+            <div class="project-links">
+              <a class="case-link" href="https://github.com/vcsk02/PoreMeasure-Validation/blob/main/docs/RESULTS.md" data-case="case-poremeasure">Case study <span aria-hidden="true">→</span></a>
+              <a class="source-link" href="https://github.com/vcsk02/PoreMeasure-Validation" aria-label="PoreMeasure source on GitHub">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card compact-card" data-categories="language systems" aria-labelledby="relay-title">
+          <div class="project-body">
+            <p class="project-category">Agent Infrastructure</p>
+            <h3 id="relay-title">Relay</h3>
+            <p>An always-on personal agent harness with persistent memory, restart-safe timers, and human approval for drafts.</p>
+            <ul class="tag-list" aria-label="Technologies">
+              <li>Python</li><li>SQLite</li><li>Claude Agent SDK</li>
+            </ul>
+            <div class="project-links">
+              <a class="case-link" href="https://github.com/vcsk02/CMPE297-Midterm" data-case="case-relay">Case study <span aria-hidden="true">→</span></a>
+              <a class="source-link" href="https://github.com/vcsk02/CMPE297-Midterm" aria-label="Relay source on GitHub">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card compact-card" data-categories="language" aria-labelledby="tuning-title">
+          <div class="project-body">
+            <p class="project-category">Language Model Training</p>
+            <h3 id="tuning-title">LLM Fine-Tuning Lab</h3>
+            <p>Five coursework notebooks covering full fine-tuning, LoRA, preference optimization, reasoning rewards, and continued pretraining.</p>
+            <ul class="tag-list" aria-label="Technologies">
+              <li>Transformers</li><li>TRL</li><li>PEFT</li>
+            </ul>
+            <div class="project-links">
+              <a class="case-link" href="https://github.com/vcsk02/Modern-AI-with-unsloth.ai" data-case="case-tuning">Case study <span aria-hidden="true">→</span></a>
+              <a class="source-link" href="https://github.com/vcsk02/Modern-AI-with-unsloth.ai" aria-label="LLM Fine-Tuning Lab source on GitHub">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card compact-card" data-categories="systems" aria-labelledby="beam-title">
+          <div class="project-body">
+            <p class="project-category">Data Engineering</p>
+            <h3 id="beam-title">Apache Beam Pipelines</h3>
+            <p>A Colab walkthrough of data ingestion, reusable transforms, and fixed-window processing with Apache Beam.</p>
+            <ul class="tag-list" aria-label="Technologies">
+              <li>Python</li><li>Apache Beam</li><li>Colab</li>
+            </ul>
+            <div class="project-links">
+              <a class="case-link" href="https://github.com/vcsk02/Apache-beam-data-engineering" data-case="case-beam">Case study <span aria-hidden="true">→</span></a>
+              <a class="source-link" href="https://github.com/vcsk02/Apache-beam-data-engineering" aria-label="Apache Beam Pipelines source on GitHub">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <a class="archive-link" href="https://github.com/vcsk02?tab=repositories">All repositories on GitHub <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="edge about-grid">
+        <div class="portrait-wrap">
+          <img src="assets/vineeth-kandukuri.webp" width="636" height="900" loading="lazy" decoding="async" alt="Vineeth Kandukuri">
+        </div>
+        <div class="about-content">
+          <p class="eyebrow">About me</p>
+          <h2 id="about-title">Hi, I’m Vineeth<span class="period">.</span></h2>
+          <p>I’m Vineeth Chandra Sai Kandukuri, a software engineer based in San Jose, California, with a computer engineering background at San José State University.</p>
+          <p>My work spans the systems around ML models as well as the models themselves. I like to make experiments repeatable, compare them against simple baselines, and document where the results hold up.</p>
+          <dl class="toolkit">
+            <div><dt>AI &amp; ML</dt><dd>PyTorch, Torchvision, retrieval, embeddings</dd></div>
+            <div><dt>Software &amp; data</dt><dd>Python, C++, FastAPI, React, SQLite, Apache Beam</dd></div>
+            <div><dt>Evaluation</dt><dd>Detection metrics, segmentation metrics, ONNX inference parity</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section edge experience" id="experience" aria-labelledby="experience-title">
+      <div class="section-intro">
+        <div>
+          <p class="eyebrow">Background</p>
+          <h2 id="experience-title">Experience<span class="period">.</span></h2>
+        </div>
+      </div>
+      <div class="experience-list">
+        <article class="experience-item">
+          <div class="experience-org"><h3>San José State University</h3><p class="project-category">Electrical Engineering</p></div>
+          <div><h4>Student Lab Assistant</h4><p>Supported faculty and maintained a 50-computer Windows and Linux lab, including server and domain configuration.</p></div>
+        </article>
+        <article class="experience-item">
+          <div class="experience-org"><h3>IBM</h3><p class="project-category">Summer 2022</p></div>
+          <div><h4>Good Tech Scholar</h4><p>Collaborated on a web application to help distribute goods to underserved communities using React, Node.js, Firebase, and IBM Cloud.</p></div>
+        </article>
+        <article class="experience-item">
+          <div class="experience-org"><h3>STEM-Away</h3><p class="project-category">Summer 2021</p></div>
+          <div><h4>Project Management Lead</h4><p>Led a seven-person team focused on text classification and analyzed forum tags to improve data quality.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="edge contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let’s talk<span class="period">.</span></h2>
+          <p>Reach out about applied AI, ML engineering, or software engineering opportunities.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:vcsk02@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="https://www.linkedin.com/in/vineethkandukuri/">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="edge site-footer">
+    <a class="brand footer-brand" href="#top"><span class="monogram" aria-hidden="true">VK</span><span>Vineeth Kandukuri</span></a>
+    <div class="footer-links">
+      <a href="https://github.com/vcsk02">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <dialog id="case-dialog" class="case-dialog" aria-labelledby="case-dialog-title">
+    <div class="dialog-shell">
+      <form method="dialog">
+        <button class="dialog-close" type="submit" aria-label="Close case study" autofocus>×</button>
+      </form>
+      <div id="case-content"></div>
+    </div>
+  </dialog>
+
+  <template id="case-clinical">
+    <p class="eyebrow">Retrieval-Augmented Generation</p>
+    <h2 id="case-dialog-title">Clinical AI Assistant</h2>
+    <p>How can a research assistant answer questions using only a supplied collection of datasets and papers? This offline-first prototype pairs semantic search with a local application interface.</p>
+    <h3>Implementation</h3>
+    <p>Sentence-transformer embeddings support retrieval via Chroma or FAISS. Streamlit provides the interface, and FastAPI provides the service layer.</p>
+    <h3>Project scope</h3>
+    <p>The prototype demonstrates document retrieval and question answering. It has no clinical validation.</p>
+    <a class="button button-primary" href="https://github.com/vcsk02/clinical-ai-assistant">View repository <span aria-hidden="true">↗</span></a>
+  </template>
+  <template id="case-roadsight">
+    <p class="eyebrow">Computer Vision · Evaluation</p>
+    <h2 id="case-dialog-title">RoadSight</h2>
+    <p>RoadSight evaluates one fixed, pretrained detector under six image degradations. It compares raw and adaptively enhanced inputs using controlled corruption levels, AP50, and operating-threshold recall.</p>
+    <h3>What the experiment found</h3>
+    <p>On 12 Penn-Fudan images, the study covered 38 combinations of preprocessing pipeline and image condition. At the most severe occlusion level, raw recall fell to 42.86%. The report includes operating thresholds and the limits of this small evaluation subset.</p>
+    <a class="button button-primary" href="https://github.com/vcsk02/roadsight-perception/blob/main/docs/EXPERIMENT.md">Read the experiment <span aria-hidden="true">↗</span></a>
+  </template>
+  <template id="case-poremeasure">
+    <p class="eyebrow">Image Segmentation · Inference</p>
+    <h2 id="case-dialog-title">PoreMeasure</h2>
+    <p>PoreMeasure compares a small U-Net against Otsu thresholding on synthetic images with known porous geometry. It measures segmentation quality and downstream porosity error, then checks the exported model across Python and C++.</p>
+    <h3>What the experiment found</h3>
+    <p>On 18 held-out synthetic specimens, U-Net Dice reached 0.851 in the high-noise condition, compared with 0.721 for Otsu. Otsu scored higher on clean images. Python and C++ ONNX outputs matched in the reported parity checks.</p>
+    <a class="button button-primary" href="https://github.com/vcsk02/PoreMeasure-Validation/blob/main/docs/RESULTS.md">Read the results <span aria-hidden="true">↗</span></a>
+  </template>
+  <template id="case-relay">
+    <p class="eyebrow">Agent Infrastructure</p>
+    <h2 id="case-dialog-title">Relay</h2>
+    <p>A background worker connects an inbox, timers, persistent memory, and a review queue. SQLite stores state across restarts, and the planner can run locally or through the Claude Agent SDK.</p>
+    <h3>What the demo verifies</h3>
+    <p>The walkthrough queues a message before startup, recovers an overdue timer after restart, and exercises draft approval and denial. An approved draft goes to a local outbox, and a second approval leaves one stored copy.</p>
+    <a class="button button-primary" href="https://github.com/vcsk02/CMPE297-Midterm">View demo and code <span aria-hidden="true">↗</span></a>
+  </template>
+  <template id="case-tuning">
+    <p class="eyebrow">Language Model Training</p>
+    <h2 id="case-dialog-title">LLM Fine-Tuning Lab</h2>
+    <p>Five small coursework notebooks explore full fine-tuning, LoRA, DPO, GRPO, and continued pretraining using a small open-weights language model.</p>
+    <h3>What the notebooks cover</h3>
+    <p>Each notebook includes the input data format, training loop, inference examples, and artifact export. The GRPO notebook uses an exact-match reward on small arithmetic tasks.</p>
+    <a class="button button-primary" href="https://github.com/vcsk02/Modern-AI-with-unsloth.ai">Explore the notebooks <span aria-hidden="true">↗</span></a>
+  </template>
+  <template id="case-beam">
+    <p class="eyebrow">Data Engineering</p>
+    <h2 id="case-dialog-title">Apache Beam Pipelines</h2>
+    <p>This notebook explores how Apache Beam composes a data pipeline, starting with reading and writing records and moving through mapping, filtering, partitioning, and custom transforms.</p>
+    <h3>How to explore it</h3>
+    <p>The Colab notebook runs the examples with Beam’s DirectRunner and a simple sample dataset. It includes composite transforms and a fixed-window example.</p>
+    <a class="button button-primary" href="https://github.com/vcsk02/Apache-beam-data-engineering">View notebook and code <span aria-hidden="true">↗</span></a>
+  </template>
+</body>
+</html>
